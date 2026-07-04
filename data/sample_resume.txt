@@ -1,0 +1,31 @@
+Nikitha Mitte
+Email: nikitha.mitte@example.com | Phone: +91-9876543210
+LinkedIn: linkedin.com/in/nikitha-mitte | GitHub: github.com/NikithaMitte
+
+EDUCATION
+B.Tech in Computer Science & Engineering (AI & ML)
+XYZ Institute of Technology, Kurnool, Andhra Pradesh
+Expected Graduation: 2027
+
+SKILLS
+Python, Java, HTML, CSS, SQL, Machine Learning, Pandas, NumPy, Git, GitHub
+
+PROJECTS
+1. Student Performance Predictor
+   Built a machine learning model to predict student exam scores using
+   regression techniques. Achieved 87% accuracy on test data.
+
+2. Portfolio Website
+   Designed and developed a personal portfolio website using React and
+   deployed it using GitHub Pages.
+
+INTERNSHIPS
+AI/ML Intern, ABC Tech Solutions (Summer 2025)
+Worked on data cleaning and model training for a customer churn prediction project.
+
+CERTIFICATIONS
+- Machine Learning by Andrew Ng (Coursera)
+- Python for Data Science (Infosys Springboard)
+
+CODING PROFILES
+LeetCode: leetcode.com/NikithaMitte
